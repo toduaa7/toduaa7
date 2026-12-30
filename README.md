@@ -39,10 +39,6 @@ Custom Java plugins featuring:
 - APIs and backend development
 - Retrieval-Augmented Generation (RAG)
 
-## 📊 GitHub Statistics
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=toduaa7&show_icons=true&theme=github_dark&hide_border=true)
-
 ## 🌐 Portfolio
 
 [Explore my projects and gameplay demonstrations](https://todua-dev.mate-todua0812.workers.dev/)
